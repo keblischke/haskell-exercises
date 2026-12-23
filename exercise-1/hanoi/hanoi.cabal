@@ -1,0 +1,45 @@
+cabal-version:      3.0
+name:               hanoi
+version:            0.1.0.0
+synopsis:           Recursive solution to the Towers of Hanoi puzzle
+description:        A Haskell exercise in recursion. The goal is to generate
+                    a sequence of moves that transfers a stack of discs
+                    from one peg to another without ever placing a larger
+                    disc on top of a smaller one.
+license:            MIT
+license-file:       LICENSE.md
+author:             Kevin Blischke
+maintainer:         ke.blischke@gmail.com
+category:           Math
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md
+
+common defaults
+    ghc-options: -Wall
+    default-language: GHC2024
+    build-depends:
+        base ^>=4.20.2.0
+
+library
+    import:           defaults
+    exposed-modules:
+        Hanoi
+    hs-source-dirs:   src
+
+executable hanoi
+    import:           defaults
+    main-is:          Main.hs
+    build-depends:
+        hanoi
+    hs-source-dirs:   app
+
+test-suite hanoi-test
+    import:           defaults
+    other-modules:
+        HanoiTest
+    type:             exitcode-stdio-1.0
+    hs-source-dirs:   test
+    main-is:          Main.hs
+    build-depends:
+        hanoi,
+        HUnit ^>=1.6

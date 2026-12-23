@@ -9,9 +9,10 @@ work with the entire collection from the repository root.
 
 ## Exercises
 
-| Exercise | Package  | Goal                                                  |
-| :------- | :------- | :---------------------------------------------------- |
-| 1        | `credit` | Validate a credit card number with the Luhn algorithm |
+| Exercise | Package  | Goal                                                   |
+| :------- | :------- | :----------------------------------------------------- |
+| 1        | `credit` | Validate a credit card number with the Luhn algorithm. |
+| 1        | `hanoi`  | Get all moves to solve a "Towers of Hanoi" game.       |
 
 ## Usage
 
