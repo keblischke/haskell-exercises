@@ -1,0 +1,15 @@
+# Cabal
+dist-newstyle/
+dist/
+cabal.project.local
+cabal.project.local~
+
+# GHC
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+.ghc.environment.*
+
+# Haskell Language Server
+.hie/
