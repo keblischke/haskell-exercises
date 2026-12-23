@@ -9,9 +9,9 @@ work with the entire collection from the repository root.
 
 ## Exercises
 
-| Exercise | Package | Goal |
-| :------- | :------ | :--- |
-|          |         |      |
+| Exercise | Package              | Goal                                                  |
+| :------- | :------------------- | :---------------------------------------------------- |
+| 1        | `credit-card-number` | Validate a credit card number with the Luhn algorithm |
 
 ## Usage
 

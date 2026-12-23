@@ -1,0 +1,45 @@
+cabal-version:      3.0
+name:               credit-card-number
+version:            0.1.0.0
+synopsis:           Credit card number validation using the Luhn algorithm
+description:        A Haskell exercise implementing credit card number
+                    validation using the Luhn algorithm.
+license:            MIT
+license-file:       LICENSE.md
+author:             Kevin Blischke
+maintainer:         ke.blischke@gmail.com
+category:           Math
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md
+
+common defaults
+    ghc-options: -Wall
+    default-language: GHC2024
+    build-depends:
+        base ^>=4.20.2.0
+
+library
+    import:           defaults
+    exposed-modules:
+        CreditCard
+        Decimal
+    hs-source-dirs:   src
+
+executable credit-card-number
+    import:           defaults
+    main-is:          Main.hs
+    build-depends:
+        credit-card-number
+    hs-source-dirs:   app
+
+test-suite credit-card-number-test
+    import:           defaults
+    other-modules:
+        CreditCardTest
+        DecimalTest
+    type:             exitcode-stdio-1.0
+    hs-source-dirs:   test
+    main-is:          Main.hs
+    build-depends:
+        credit-card-number,
+        HUnit ^>=1.6
