@@ -1,6 +1,6 @@
 module Main (main) where
 
-import CreditCardTest qualified
+import CreditTest qualified
 import DecimalTest qualified
 import Test.HUnit (Test (TestList), runTestTTAndExit)
 
@@ -8,6 +8,6 @@ main :: IO ()
 main =
   runTestTTAndExit $
     TestList
-      [ CreditCardTest.tests,
+      [ CreditTest.tests,
         DecimalTest.tests
       ]

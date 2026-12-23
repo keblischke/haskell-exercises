@@ -1,9 +1,9 @@
-module CreditCardTest (tests) where
+module CreditTest (tests) where
 
-import CreditCard (validate)
+import Credit (validate)
 import Test.HUnit (Test (TestList), (~:), (~?=))
 
--- | Test cases for the CreditCard.validate function.
+-- | Test cases for the Credit.validate function.
 testCases :: [(Integer, Bool)]
 testCases =
   [ (4012888888881881, True),
@@ -14,7 +14,7 @@ testCases =
     (-123, False)
   ]
 
--- | Test the CreditCard.validate function.
+-- | Test the Credit.validate function.
 tests :: Test
 tests =
   TestList

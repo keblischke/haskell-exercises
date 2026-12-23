@@ -1,4 +1,4 @@
-module CreditCard (validate) where
+module Credit (validate) where
 
 -- | Validates a credit card number with the Luhn algorithm.
 validate :: Integer -> Bool

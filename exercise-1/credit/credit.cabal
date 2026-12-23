@@ -1,5 +1,5 @@
 cabal-version:      3.0
-name:               credit-card-number
+name:               credit
 version:            0.1.0.0
 synopsis:           Credit card number validation using the Luhn algorithm
 description:        A Haskell exercise implementing credit card number
@@ -21,25 +21,25 @@ common defaults
 library
     import:           defaults
     exposed-modules:
-        CreditCard
+        Credit
         Decimal
     hs-source-dirs:   src
 
-executable credit-card-number
+executable credit
     import:           defaults
     main-is:          Main.hs
     build-depends:
-        credit-card-number
+        credit
     hs-source-dirs:   app
 
-test-suite credit-card-number-test
+test-suite credit-test
     import:           defaults
     other-modules:
-        CreditCardTest
+        CreditTest
         DecimalTest
     type:             exitcode-stdio-1.0
     hs-source-dirs:   test
     main-is:          Main.hs
     build-depends:
-        credit-card-number,
+        credit,
         HUnit ^>=1.6

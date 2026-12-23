@@ -1,6 +1,6 @@
 module Main (main) where
 
-import CreditCard (validate)
+import Credit (validate)
 import Decimal (isDecimal)
 import System.Environment (getArgs)
 
@@ -12,4 +12,4 @@ main = do
     [n]
       | isDecimal n -> (print . validate . read) n
       | otherwise -> putStrLn "Expected decimal digits only."
-    _ -> putStrLn "Usage: validate-credit-card-number <digits>"
+    _ -> putStrLn "Usage: credit <digits>"
