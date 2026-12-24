@@ -2,14 +2,20 @@ module Main (main) where
 
 import Credit (validate)
 import Decimal (isDecimal)
-import System.Environment (getArgs)
+import System.IO (hFlush, stdout)
 
--- | Takes a credit card number as command-line argument and validates it.
+-- | Reads a credit card number and validates it.
 main :: IO ()
 main = do
-  args <- getArgs
-  case args of
-    [n]
-      | isDecimal n -> (print . validate . read) n
-      | otherwise -> putStrLn "Expected decimal digits only."
-    _ -> putStrLn "Usage: credit <digits>"
+  putStrLn
+    "################################\n\
+    \# Credit Card Number Validator #\n\
+    \################################\n"
+
+  putStr "Credit card number: "
+  hFlush stdout
+  input <- getLine
+
+  if isDecimal input
+    then putStrLn (if validate (read input) then "Valid" else "Invalid")
+    else putStrLn "Expected decimal digits only."

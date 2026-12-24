@@ -30,7 +30,6 @@ cabal test all   # Execute all package tests.
 To work on a single exercise, use its package name:
 
 ```sh
-cabal run <package> [-- ...<arg>]                # Recompile and run package.
 cabal test <package> --test-show-details=direct  # Run package test.
 cabal repl lib:<package>                         # Load package into GHCi REPL.
 ```
